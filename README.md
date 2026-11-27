@@ -91,8 +91,11 @@ Como usar
 
 Fonte dos Arquivos:
 Cassandra 2.1b - Membro aleatório do CodeNexus (servidor cujo Morlsara (Criador) era ativo e divulgava a Cassandra)
+
 Cassandra v3 Antiga - Repositorio Oficial Morlsara
+
 Cassandra v3 Novo - Repositorio Oficial Morlsara
+
 Todos os .zip se tacar no TotalVirus vão acusar por conta das palavras chaves e tal, mas eu investiguei um por um dividindo cada .zip em 6 partes e botando 6 agentes 1 em cada parte para analisar e me trazer o resultado e o resultado de um dos .zip foi o seguinte (n coloquei o resto pq é basicamente a msm coisa):
 
 
